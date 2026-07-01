@@ -1,0 +1,6 @@
+{
+	"parent": "item/bookshelf/bookshelf_base",
+	"textures": {
+		"1": "item/bookshelf/bookshelf_corobok"
+	}
+}

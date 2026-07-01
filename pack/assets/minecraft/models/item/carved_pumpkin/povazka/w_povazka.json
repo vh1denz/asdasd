@@ -1,0 +1,7 @@
+{
+	"parent": "item/carved_pumpkin/povazka/povazka_base",
+	"textures": {
+		"particle": "item/carved_pumpkin/povazka/w_povazka",
+		"0": "item/carved_pumpkin/povazka/w_povazka"
+	}
+}

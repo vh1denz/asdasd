@@ -1,0 +1,7 @@
+{
+	"parent": "item/decorated_pot/visoki/visoki_base",
+	"textures": {
+		"2": "item/decorated_pot/visoki/brown",
+		"particle": "item/decorated_pot/visoki/brown"
+	}
+}
