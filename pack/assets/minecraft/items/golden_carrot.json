@@ -1,0 +1,32 @@
+{
+	"model": {
+		"type": "condition",
+		"property": "has_component",
+		"component": "custom_name",
+		"on_true": {
+			"type": "select",
+			"property": "component",
+			"component": "custom_name",
+			"cases": [
+				{
+					"when": [
+						"Golden berries",
+						"Золотые ягоды"
+					],
+					"model": {
+						"type": "model",
+						"model": "item/golden_carrot/golden_berry"
+					}
+				}
+			],
+			"fallback": {
+				"type": "model",
+				"model": "item/golden_carrot"
+			}
+		},
+		"on_false": {
+			"type": "model",
+			"model": "item/golden_carrot"
+		}
+	}
+}

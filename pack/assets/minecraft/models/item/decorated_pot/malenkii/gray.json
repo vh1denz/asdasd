@@ -1,0 +1,7 @@
+{
+	"parent": "item/decorated_pot/malenkii/malenkii_base",
+	"textures": {
+		"2": "item/decorated_pot/malenkii/gray",
+		"particle": "item/decorated_pot/malenkii/gray"
+	}
+}

@@ -1,0 +1,13 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/boykisser.png",
+            "ascent": 7,
+            "height": 50,
+            "chars": [
+                    "\u04EA"
+                ]
+        }
+    ]
+}

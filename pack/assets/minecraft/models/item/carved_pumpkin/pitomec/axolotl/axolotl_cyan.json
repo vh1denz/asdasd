@@ -1,0 +1,7 @@
+{
+	"parent": "item/carved_pumpkin/pitomec/axolotl/axolotl_base",
+	"textures": {
+		"particle": "item/carved_pumpkin/pitomec/axolotl/axolotl_cyan",
+		"1": "item/carved_pumpkin/pitomec/axolotl/axolotl_cyan"
+	}
+}

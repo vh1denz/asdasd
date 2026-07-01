@@ -1,0 +1,2977 @@
+{
+  "acacia_door": {
+    "base": "item/acacia_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/acacia_vibitaia_door"
+      }
+    ]
+  },
+  "bamboo_door": {
+    "base": "item/bamboo_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/bamboo_vibitaia_door"
+      }
+    ]
+  },
+  "birch_door": {
+    "base": "item/birch_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/birch_vibitaia_door"
+      }
+    ]
+  },
+  "book": {
+    "base": "item/book",
+    "variants": [
+      {
+        "when": [
+          "Book stack",
+          "Книжная стопка"
+        ],
+        "model": "item/book/books"
+      },
+      {
+        "when": [
+          "Brown book",
+          "Коричневая книга"
+        ],
+        "model": "item/book/brown_book"
+      },
+      {
+        "when": [
+          "Brown and gray book",
+          "Коричневая и серая книга"
+        ],
+        "model": "item/book/brown_gray_book"
+      },
+      {
+        "when": [
+          "Gray book",
+          "Серая книга"
+        ],
+        "model": "item/book/gray_book"
+      },
+      {
+        "when": [
+          "Green book",
+          "Зелёная книга"
+        ],
+        "model": "item/book/green_book"
+      },
+      {
+        "when": [
+          "Green purple book",
+          "Зелёная и фиолетовая книга"
+        ],
+        "model": "item/book/green_purple_book"
+      },
+      {
+        "when": [
+          "Purple book",
+          "Фиолетовая книга"
+        ],
+        "model": "item/book/purple_book"
+      }
+    ]
+  },
+  "bookshelf": {
+    "base": "block/bookshelf",
+    "variants": [
+      {
+        "when": [
+          "Bookshelf with nothing",
+          "Книжная полка с ничем"
+        ],
+        "model": "item/bookshelf/bookshelf_0"
+      },
+      {
+        "when": [
+          "Bookshelf with azalea",
+          "Книжная полка с азалией"
+        ],
+        "model": "item/bookshelf/bookshelf_2"
+      },
+      {
+        "when": [
+          "Bookshelf with box",
+          "Книжная полка с коробочкой"
+        ],
+        "model": "item/bookshelf/bookshelf_corobok"
+      },
+      {
+        "when": [
+          "Bookshelf with jewelry",
+          "Книжная полка с драгоценностями"
+        ],
+        "model": "item/bookshelf/bookshelf_dragocennosti"
+      },
+      {
+        "when": [
+          "Bookshelf with papers",
+          "Книжная полка с бумагами"
+        ],
+        "model": "item/bookshelf/bookshelf_paper"
+      },
+      {
+        "when": [
+          "Bookshelf with cobwebs",
+          "Книжная полка с паутиной"
+        ],
+        "model": "item/bookshelf/bookshelf_pautina"
+      }
+    ]
+  },
+  "bread": {
+    "base": "item/bread",
+    "variants": [
+      {
+        "when": [
+          "Pancakes",
+          "Блины"
+        ],
+        "model": "item/bread/blins"
+      },
+      {
+        "when": [
+          "Chocolate pancakes",
+          "Шоколадные блины"
+        ],
+        "model": "item/bread/blins_chocolate"
+      },
+      {
+        "when": [
+          "Cupcake",
+          "Кекс"
+        ],
+        "model": "item/bread/keks"
+      },
+      {
+        "when": [
+          "Piece of cake",
+          "Кусок торта"
+        ],
+        "model": "item/bread/piece_cake"
+      },
+      {
+        "when": [
+          "Chocolate piece of cake",
+          "Шоколадный кусок торта"
+        ],
+        "model": "item/bread/chocolate_piece_cake"
+      }
+    ]
+  },
+  "brick": {
+    "base": "item/brick",
+    "variants": [
+      {
+        "when": [
+          "Brick 1",
+          "Кирпич 1"
+        ],
+        "model": "item/brick/brick"
+      },
+      {
+        "when": [
+          "Brick 2",
+          "Кирпич 2"
+        ],
+        "model": "item/brick/bricks_2"
+      },
+      {
+        "when": [
+          "Brick 3",
+          "Кирпич 3"
+        ],
+        "model": "item/brick/bricks_3"
+      },
+      {
+        "when": [
+          "Brick 4",
+          "Кирпич 4"
+        ],
+        "model": "item/brick/bricks_4"
+      },
+      {
+        "when": [
+          "Brick 5",
+          "Кирпич 5"
+        ],
+        "model": "item/brick/bricks_5"
+      },
+      {
+        "when": [
+          "Brick 6",
+          "Кирпич 6"
+        ],
+        "model": "item/brick/bricks_6"
+      },
+      {
+        "when": [
+          "Brick 7",
+          "Кирпич 7"
+        ],
+        "model": "item/brick/bricks_7"
+      },
+      {
+        "when": [
+          "Brick 8",
+          "Кирпич 8"
+        ],
+        "model": "item/brick/bricks_8"
+      },
+      {
+        "when": [
+          "Brick 9",
+          "Кирпич 9"
+        ],
+        "model": "item/brick/bricks_9"
+      }
+    ]
+  },
+  "brush": {
+    "base": "item/brush",
+    "variants": [
+      {
+        "when": [
+          "Mop",
+          "Швабра"
+        ],
+        "model": "item/brush/mop"
+      },
+      {
+        "when": [
+          "Mop with cloth",
+          "Швабра c тряпкой"
+        ],
+        "model": "item/brush/mop_with_cloth"
+      }
+    ]
+  },
+  "cake": {
+    "base": "item/cake",
+    "variants": [
+      {
+        "when": [
+          "Wedding cake",
+          "Свадебный торт"
+        ],
+        "model": "item/cake/cake_wedding"
+      }
+    ]
+  },
+  "carved_pumpkin": {
+    "base": "block/carved_pumpkin",
+    "variants": [
+      {
+        "when": [
+          "Convolvulus",
+          "Вьюнок"
+        ],
+        "model": "item/carved_pumpkin/vyunki/vyunok"
+      },
+      {
+        "when": [
+          "Convolvulus of azalea",
+          "Вьюнок из азалии"
+        ],
+        "model": "item/carved_pumpkin/vyunki/vyunok_azalii"
+      },
+      {
+        "when": [
+          "Convolvulus of sakura",
+          "Вьюнок из сакуры"
+        ],
+        "model": "item/carved_pumpkin/vyunki/vyunok_sakura"
+      },
+      {
+        "when": [
+          "Convolvulus of berries",
+          "Вьюнок из ягод"
+        ],
+        "model": "item/carved_pumpkin/vyunki/vyunok_azalii"
+      },
+      {
+        "when": [
+          "Cool black sunglasses 1",
+          "Крутые чёрные очки 1"
+        ],
+        "model": "item/carved_pumpkin/o4ku/black_glasses/black_glasses_1"
+      },
+      {
+        "when": [
+          "Cool black sunglasses 2",
+          "Крутые чёрные очки 2"
+        ],
+        "model": "item/carved_pumpkin/o4ku/black_glasses/black_glasses_2"
+      },
+      {
+        "when": [
+          "Cool black sunglasses 3",
+          "Крутые чёрные очки 3"
+        ],
+        "model": "item/carved_pumpkin/o4ku/black_glasses/black_glasses_3"
+      },
+      {
+        "when": [
+          "Cool black sunglasses 4",
+          "Крутые чёрные очки 4"
+        ],
+        "model": "item/carved_pumpkin/o4ku/black_glasses/black_glasses_4"
+      },
+      {
+        "when": [
+          "Movie glasses 1",
+          "Кино очки 1"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cinema_glasses/cinema_glasses_1"
+      },
+      {
+        "when": [
+          "Movie glasses 2",
+          "Кино очки 2"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cinema_glasses/cinema_glasses_2"
+      },
+      {
+        "when": [
+          "Movie glasses 3",
+          "Кино очки 3"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cinema_glasses/cinema_glasses_3"
+      },
+      {
+        "when": [
+          "Movie glasses 4",
+          "Кино очки 4"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cinema_glasses/cinema_glasses_4"
+      },
+      {
+        "when": [
+          "Sexy sunglasses 1",
+          "Сексуальные очки 1"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cool_glasses/cool_glasses_1"
+      },
+      {
+        "when": [
+          "Sexy sunglasses 2",
+          "Сексуальные очки 2"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cool_glasses/cool_glasses_2"
+      },
+      {
+        "when": [
+          "Sexy sunglasses 3",
+          "Сексуальные очки 3"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cool_glasses/cool_glasses_3"
+      },
+      {
+        "when": [
+          "Sexy sunglasses 4",
+          "Сексуальные очки 4"
+        ],
+        "model": "item/carved_pumpkin/o4ku/cool_glasses/cool_glasses_4"
+      },
+      {
+        "when": [
+          "Copper monocle 1",
+          "Медный монокль 1"
+        ],
+        "model": "item/carved_pumpkin/o4ku/copper_monocle/copper_monocle_1"
+      },
+      {
+        "when": [
+          "Copper monocle 2",
+          "Медный монокль 2"
+        ],
+        "model": "item/carved_pumpkin/o4ku/copper_monocle/copper_monocle_2"
+      },
+      {
+        "when": [
+          "Copper monocle 3",
+          "Медный монокль 3"
+        ],
+        "model": "item/carved_pumpkin/o4ku/copper_monocle/copper_monocle_3"
+      },
+      {
+        "when": [
+          "Copper monocle 4",
+          "Медный монокль 4"
+        ],
+        "model": "item/carved_pumpkin/o4ku/copper_monocle/copper_monocle_4"
+      },
+      {
+        "when": [
+          "Gold monocle 1",
+          "Золотой монокль 1"
+        ],
+        "model": "item/carved_pumpkin/o4ku/gold_monocle/gold_monocle_1"
+      },
+      {
+        "when": [
+          "Gold monocle 2",
+          "Золотой монокль 2"
+        ],
+        "model": "item/carved_pumpkin/o4ku/gold_monocle/gold_monocle_2"
+      },
+      {
+        "when": [
+          "Gold monocle 3",
+          "Золотой монокль 3"
+        ],
+        "model": "item/carved_pumpkin/o4ku/gold_monocle/gold_monocle_3"
+      },
+      {
+        "when": [
+          "Gold monocle 4",
+          "Золотой монокль 4"
+        ],
+        "model": "item/carved_pumpkin/o4ku/gold_monocle/gold_monocle_4"
+      },
+      {
+        "when": [
+          "Green glasses purpose 1",
+          "Очки зелёного назначения 1"
+        ],
+        "model": "item/carved_pumpkin/o4ku/green_glasses/green_glasses_1"
+      },
+      {
+        "when": [
+          "Green glasses purpose 2",
+          "Очки зелёного назначения 2"
+        ],
+        "model": "item/carved_pumpkin/o4ku/green_glasses/green_glasses_2"
+      },
+      {
+        "when": [
+          "Green glasses purpose 3",
+          "Очки зелёного назначения 3"
+        ],
+        "model": "item/carved_pumpkin/o4ku/green_glasses/green_glasses_3"
+      },
+      {
+        "when": [
+          "Green glasses purpose 4",
+          "Очки зелёного назначения 4"
+        ],
+        "model": "item/carved_pumpkin/o4ku/green_glasses/green_glasses_4"
+      },
+      {
+        "when": [
+          "Simplified monocle 1",
+          "Упрощённый монокль 1"
+        ],
+        "model": "item/carved_pumpkin/o4ku/simple_monocle/simple_monocle_1"
+      },
+      {
+        "when": [
+          "Simplified monocle 2",
+          "Упрощённый монокль 2"
+        ],
+        "model": "item/carved_pumpkin/o4ku/simple_monocle/simple_monocle_2"
+      },
+      {
+        "when": [
+          "Simplified monocle 3",
+          "Упрощённый монокль 3"
+        ],
+        "model": "item/carved_pumpkin/o4ku/simple_monocle/simple_monocle_3"
+      },
+      {
+        "when": [
+          "Simplified monocle 4",
+          "Упрощённый монокль 4"
+        ],
+        "model": "item/carved_pumpkin/o4ku/simple_monocle/simple_monocle_4"
+      },
+      {
+        "when": "࢟Цилиндр БХ⢚",
+        "model": "item/carved_pumpkin/cylinder/black_hat"
+      },
+      {
+        "when": [
+          "Black cylinder",
+          "Чёрный цилиндр"
+        ],
+        "model": "item/carved_pumpkin/cylinder/cylinder"
+      },
+      {
+        "when": [
+          "Cylinder with clasp",
+          "Цилиндр с застёжкой"
+        ],
+        "model": "item/carved_pumpkin/cylinder/cylinder_2"
+      },
+      {
+        "when": [
+          "Uncle Sam's cylinder",
+          "Цилиндр дяди Сэма"
+        ],
+        "model": "item/carved_pumpkin/cylinder/cylinder_dadyi_sema"
+      },
+      {
+        "when": [
+          "Ghastly Gibus",
+          "Жуткий шапокляк"
+        ],
+        "model": "item/carved_pumpkin/cylinder/cylinder_gibus"
+      },
+      {
+        "when": [
+          "Long cylinder with clasp",
+          "Длинный цилиндр с застёжкой"
+        ],
+        "model": "item/carved_pumpkin/cylinder/cylinder_long"
+      },
+      {
+        "when": [
+          "Steampunk cylinder",
+          "Стимпанк цилиндр"
+        ],
+        "model": "item/carved_pumpkin/cylinder/cylinder_steampunk"
+      },
+      {
+        "when": [
+          "Mini cylinder",
+          "Мини цилиндр"
+        ],
+        "model": "item/carved_pumpkin/cylinder/mini_cylinder"
+      },
+      {
+        "when": [
+          "Anger",
+          "Злость"
+        ],
+        "model": "item/carved_pumpkin/emotes/angry"
+      },
+      {
+        "when": [
+          "Puke",
+          "Блевать"
+        ],
+        "model": "item/carved_pumpkin/emotes/blevotnya"
+      },
+      {
+        "when": [
+          "Hearts",
+          "Сердечки"
+        ],
+        "model": "item/carved_pumpkin/emotes/heart"
+      },
+      {
+        "when": [
+          "Weeping",
+          "Плач"
+        ],
+        "model": "item/carved_pumpkin/emotes/plak"
+      },
+      {
+        "when": [
+          "Fear",
+          "Страх"
+        ],
+        "model": "item/carved_pumpkin/emotes/pot"
+      },
+      {
+        "when": [
+          "Shock",
+          "Шок"
+        ],
+        "model": "item/carved_pumpkin/emotes/shok"
+      },
+      {
+        "when": [
+          "Fruit Shoot",
+          "В яблочко"
+        ],
+        "model": "item/carved_pumpkin/fruit_shoot/fruit_shoot"
+      },
+      {
+        "when": [
+          "Fruit Shoot dangerous",
+          "В яблочко опасное"
+        ],
+        "model": "item/carved_pumpkin/fruit_shoot/fruit_shoot_dangerous"
+      },
+      {
+        "when": [
+          "Fruit Shoot Tasty",
+          "В яблочко вкусное"
+        ],
+        "model": "item/carved_pumpkin/fruit_shoot/fruit_shoot_tasty"
+      },
+      {
+        "when": [
+          "Green Fruit Shoot",
+          "Зелёное в яблочко"
+        ],
+        "model": "item/carved_pumpkin/fruit_shoot/green_fruit_shoot"
+      },
+      {
+        "when": [
+          "Green Fruit Shoot dangerous",
+          "Зелёное в яблочко опасное"
+        ],
+        "model": "item/carved_pumpkin/fruit_shoot/green_fruit_shoot_dangerous"
+      },
+      {
+        "when": [
+          "Green Fruit Shoot Tasty",
+          "Зелёное в яблочко вкусное"
+        ],
+        "model": "item/carved_pumpkin/fruit_shoot/green_fruit_shoot_tasty"
+      },
+      {
+        "when": [
+          "Red Team Captain",
+          "Красный капитан команды"
+        ],
+        "model": "item/carved_pumpkin/furajka/capitan_comands"
+      },
+      {
+        "when": [
+          "Honcho's Headgear",
+          "Фуражка командира"
+        ],
+        "model": "item/carved_pumpkin/furajka/comander"
+      },
+      {
+        "when": [
+          "Police cap",
+          "Фуражка полицейского"
+        ],
+        "model": "item/carved_pumpkin/furajka/police"
+      },
+      {
+        "when": [
+          "Cab driver's cap",
+          "Фуражка таксиста"
+        ],
+        "model": "item/carved_pumpkin/furajka/taxi"
+      },
+      {
+        "when": [
+          "Afro",
+          "Афро"
+        ],
+        "model": "item/carved_pumpkin/hair/afro"
+      },
+      {
+        "when": [
+          "The living eye",
+          "Живой глаз"
+        ],
+        "model": "item/carved_pumpkin/halloween/eye"
+      },
+      {
+        "when": [
+          "Magic hood",
+          "Магический колпак"
+        ],
+        "model": "item/carved_pumpkin/halloween/magic_colpak"
+      },
+      {
+        "when": [
+          "Scarecrow mask",
+          "Маска пугала"
+        ],
+        "model": "item/carved_pumpkin/halloween/pugalo"
+      },
+      {
+        "when": [
+          "Horseless Headless Horsemann",
+          "Пеший всадник без головы"
+        ],
+        "model": "item/carved_pumpkin/halloween/tblkba"
+      },
+      {
+        "when": [
+          "Batman mask 1",
+          "Маска Бэтмена 1"
+        ],
+        "model": "item/carved_pumpkin/mask/batman/batman_1"
+      },
+      {
+        "when": [
+          "Batman mask 2",
+          "Маска Бэтмена 2"
+        ],
+        "model": "item/carved_pumpkin/mask/batman/batman_2"
+      },
+      {
+        "when": [
+          "Batman mask 3",
+          "Маска Бэтмена 3"
+        ],
+        "model": "item/carved_pumpkin/mask/batman/batman_3"
+      },
+      {
+        "when": [
+          "Batman mask 4",
+          "Маска Бэтмена 4"
+        ],
+        "model": "item/carved_pumpkin/mask/batman/batman_4"
+      },
+      {
+        "when": [
+          "Blue Mask 1",
+          "Синяя маска 1"
+        ],
+        "model": "item/carved_pumpkin/mask/blue/blue_1"
+      },
+      {
+        "when": [
+          "Blue Mask 2",
+          "Синяя маска 2"
+        ],
+        "model": "item/carved_pumpkin/mask/blue/blue_2"
+      },
+      {
+        "when": [
+          "Blue Mask 3",
+          "Синяя маска 3"
+        ],
+        "model": "item/carved_pumpkin/mask/blue/blue_3"
+      },
+      {
+        "when": [
+          "Blue Mask 4",
+          "Синяя маска 4"
+        ],
+        "model": "item/carved_pumpkin/mask/blue/blue_4"
+      },
+      {
+        "when": [
+          "Bloody Face Plante",
+          "Кровавая хоккейная маска"
+        ],
+        "model": "item/carved_pumpkin/mask/face_plante"
+      },
+      {
+        "when": [
+          "Fire Tooth",
+          "Огнеежка"
+        ],
+        "model": "item/carved_pumpkin/mask/fire_tooth"
+      },
+      {
+        "when": [
+          "Gradient mask 1",
+          "Маска Градиента 1"
+        ],
+        "model": "item/carved_pumpkin/mask/gradient/gradient_1"
+      },
+      {
+        "when": [
+          "Gradient mask 2",
+          "Маска Градиента 2"
+        ],
+        "model": "item/carved_pumpkin/mask/gradient/gradient_2"
+      },
+      {
+        "when": [
+          "Gradient mask 3",
+          "Маска Градиента 3"
+        ],
+        "model": "item/carved_pumpkin/mask/gradient/gradient_3"
+      },
+      {
+        "when": [
+          "Gradient mask 4",
+          "Маска Градиента 4"
+        ],
+        "model": "item/carved_pumpkin/mask/gradient/gradient_4"
+      },
+      {
+        "when": [
+          "Lutatto Mask 1",
+          "Маска Лутатто 1"
+        ],
+        "model": "item/carved_pumpkin/mask/lutatto/lutatto_1"
+      },
+      {
+        "when": [
+          "Lutatto Mask 2",
+          "Маска Лутатто 2"
+        ],
+        "model": "item/carved_pumpkin/mask/lutatto/lutatto_2"
+      },
+      {
+        "when": [
+          "Lutatto Mask 3",
+          "Маска Лутатто 3"
+        ],
+        "model": "item/carved_pumpkin/mask/lutatto/lutatto_3"
+      },
+      {
+        "when": [
+          "Lutatto Mask 4",
+          "Маска Лутатто 4"
+        ],
+        "model": "item/carved_pumpkin/mask/lutatto/lutatto_4"
+      },
+      {
+        "when": [
+          "Mad Mask",
+          "Безумный в маске"
+        ],
+        "model": "item/carved_pumpkin/mask/mad_mask"
+      },
+      {
+        "when": [
+          "Bag on the head 1",
+          "Пакет на голову 1"
+        ],
+        "model": "item/carved_pumpkin/mask/paper_pocet/paper_pocet_1"
+      },
+      {
+        "when": [
+          "Bag on the head 2",
+          "Пакет на голову 2"
+        ],
+        "model": "item/carved_pumpkin/mask/paper_pocet/paper_pocet_2"
+      },
+      {
+        "when": [
+          "Bag on the head 3",
+          "Пакет на голову 3"
+        ],
+        "model": "item/carved_pumpkin/mask/paper_pocet/paper_pocet_3"
+      },
+      {
+        "when": [
+          "Bag on the head 4",
+          "Пакет на голову 4"
+        ],
+        "model": "item/carved_pumpkin/mask/paper_pocet/paper_pocet_4"
+      },
+      {
+        "when": [
+          "Halloween mask",
+          "Хэллоуинская маска"
+        ],
+        "model": "item/carved_pumpkin/mask/pwnight_halloween_mask"
+      },
+      {
+        "when": [
+          "Disguise Demoman",
+          "Маскировка подрывник"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_demo"
+      },
+      {
+        "when": [
+          "Disguise engineer",
+          "Маскировка инженер"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_engineer"
+      },
+      {
+        "when": [
+          "Disguise Heavy",
+          "Маскировка пулемётчик"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_heavy"
+      },
+      {
+        "when": [
+          "Disguise Medic",
+          "Маскировка медик"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_medic"
+      },
+      {
+        "when": [
+          "Disguise Pyro",
+          "Маскировка поджигатель"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_pyro"
+      },
+      {
+        "when": [
+          "Disguise Skout",
+          "Маскировка разведчик"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_skout"
+      },
+      {
+        "when": [
+          "Disguise Sniper",
+          "Маскировка снайпер"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_sniper"
+      },
+      {
+        "when": [
+          "Disguise soldier",
+          "Маскировка солдат"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_soldat"
+      },
+      {
+        "when": [
+          "Disguise Spy",
+          "Маскировка шпион"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_spy"
+      },
+      {
+        "when": [
+          "Disguise Webber",
+          "Маскировка Веббер"
+        ],
+        "model": "item/carved_pumpkin/mask/spy/disguise_webber"
+      },
+      {
+        "when": [
+          "Green waves",
+          "Зелёные волны"
+        ],
+        "model": "item/carved_pumpkin/mental/green_mental"
+      },
+      {
+        "when": [
+          "Blue waves",
+          "Синие волны"
+        ],
+        "model": "item/carved_pumpkin/mental/mental"
+      },
+      {
+        "when": [
+          "Red waves",
+          "Красные волны"
+        ],
+        "model": "item/carved_pumpkin/mental/red_mental"
+      },
+      {
+        "when": [
+          "Yellow waves",
+          "Жёлтые волны"
+        ],
+        "model": "item/carved_pumpkin/mental/yellow_mental"
+      },
+      {
+        "when": [
+          "Cheater's Lament",
+          "Нимб праведника"
+        ],
+        "model": "item/carved_pumpkin/nimbus/nimbus"
+      },
+      {
+        "when": [
+          "Devil's horns",
+          "Рожки дьявола"
+        ],
+        "model": "item/carved_pumpkin/obodki/rojki_diavola"
+      },
+      {
+        "when": [
+          "Rabbit ears",
+          "Ушки кролика"
+        ],
+        "model": "item/carved_pumpkin/obodki/ushki_krolika"
+      },
+      {
+        "when": [
+          "Cat ears",
+          "Ушки котика"
+        ],
+        "model": "item/carved_pumpkin/obodki/uski_kota"
+      },
+      {
+        "when": [
+          "Captain's triangle",
+          "Капитанская треуголка"
+        ],
+        "model": "item/carved_pumpkin/pirats/capitan_black"
+      },
+      {
+        "when": [
+          "Triangle with gold trim",
+          "Треуголка с золотой отделкой"
+        ],
+        "model": "item/carved_pumpkin/pirats/capitan_gold"
+      },
+      {
+        "when": [
+          "Weathered triangle",
+          "Выветрившаяся треуголка"
+        ],
+        "model": "item/carved_pumpkin/pirats/capitan_old"
+      },
+      {
+        "when": [
+          "Turtle",
+          "Черепашка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/turtle"
+      },
+      {
+        "when": [
+          "Rainbow crab",
+          "Радужный краб"
+        ],
+        "model": "item/carved_pumpkin/pitomec/vote_crab"
+      },
+      {
+        "when": [
+          "Blue axolotl",
+          "Фиолетовый аксолотль"
+        ],
+        "model": "item/carved_pumpkin/pitomec/axolotl/axolotl_blue"
+      },
+      {
+        "when": [
+          "Cyan axolotl",
+          "Голубой аксолотль"
+        ],
+        "model": "item/carved_pumpkin/pitomec/axolotl/axolotl_cyan"
+      },
+      {
+        "when": [
+          "Gold axolotl",
+          "Золотой аксолотль"
+        ],
+        "model": "item/carved_pumpkin/pitomec/axolotl/axolotl_gold"
+      },
+      {
+        "when": [
+          "Axolotl",
+          "Аксолотль"
+        ],
+        "model": "item/carved_pumpkin/pitomec/axolotl/axolotl_lucy"
+      },
+      {
+        "when": [
+          "Wild axolotl",
+          "Дикий аксолотль"
+        ],
+        "model": "item/carved_pumpkin/pitomec/axolotl/axolotl_wild"
+      },
+      {
+        "when": [
+          "Black cat",
+          "Чёрная кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/all_black_cat"
+      },
+      {
+        "when": [
+          "Tuxedo cat",
+          "Чёрно-белая кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/black_cat"
+      },
+      {
+        "when": [
+          "British Shorthair cat",
+          "Британская кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/british_shorthair_cat"
+      },
+      {
+        "when": [
+          "Calico cat",
+          "Ситцевая кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/calico_cat"
+      },
+      {
+        "when": [
+          "Jellie cat",
+          "Джелли кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/jellie_cat"
+      },
+      {
+        "when": [
+          "Ocelot",
+          "Оцелот"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/ocelot"
+      },
+      {
+        "when": [
+          "Persian cat",
+          "Персидская кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/persian_cat"
+      },
+      {
+        "when": [
+          "Ragdoll cat",
+          "Рэгдолл кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/ragdoll_cat"
+      },
+      {
+        "when": [
+          "Red cat",
+          "Рыжая кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/red_cat"
+      },
+      {
+        "when": [
+          "Siamese cat",
+          "Сиамская кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/siamese_cat"
+      },
+      {
+        "when": [
+          "Tabby cat",
+          "Полосатая кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/tabby_cat"
+      },
+      {
+        "when": [
+          "White cat",
+          "Белая кошка"
+        ],
+        "model": "item/carved_pumpkin/pitomec/cats/white_cat"
+      },
+      {
+        "when": [
+          "Spider:3",
+          "Паучок:3",
+          "Павучок:3"
+        ],
+        "model": "item/carved_pumpkin/pitomec/mini-spider/mini-spider"
+      },
+      {
+        "when": [
+          "Blue armband",
+          "Синяя повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/b_povazka"
+      },
+      {
+        "when": [
+          "Green armband",
+          "Зелёная повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/g_povazka"
+      },
+      {
+        "when": [
+          "Gray armband",
+          "Серая повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/gr_povazka"
+      },
+      {
+        "when": [
+          "Orange armband",
+          "Оранжевая повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/o_povazka"
+      },
+      {
+        "when": [
+          "Purple armband",
+          "Фиолетовая повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/p_povazka"
+      },
+      {
+        "when": [
+          "Red armband",
+          "Красная повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/r_povazka"
+      },
+      {
+        "when": [
+          "White armband",
+          "Белая повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/w_povazka"
+      },
+      {
+        "when": [
+          "Yellow armband",
+          "Жёлтая повязка"
+        ],
+        "model": "item/carved_pumpkin/povazka/y_povazka"
+      },
+      {
+        "when": [
+          "Construction helmet",
+          "Строительная каска"
+        ],
+        "model": "item/carved_pumpkin/profesions/stroitel_hat"
+      },
+      {
+        "when": [
+          "Blue underwater mask 1",
+          "Синяя подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_b/water_mask_b_1"
+      },
+      {
+        "when": [
+          "Blue underwater mask 2",
+          "Синяя подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_b/water_mask_b_2"
+      },
+      {
+        "when": [
+          "Blue underwater mask 3",
+          "Синяя подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_b/water_mask_b_3"
+      },
+      {
+        "when": [
+          "Green underwater mask 1",
+          "Зелёная подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_g/water_mask_g_1"
+      },
+      {
+        "when": [
+          "Green underwater mask 2",
+          "Зелёная подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_g/water_mask_g_2"
+      },
+      {
+        "when": [
+          "Green underwater mask 3",
+          "Зелёная подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_g/water_mask_g_3"
+      },
+      {
+        "when": [
+          "Gray underwater mask 1",
+          "Серая подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_gr/water_mask_gr_1"
+      },
+      {
+        "when": [
+          "Gray underwater mask 2",
+          "Серая подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_gr/water_mask_gr_2"
+      },
+      {
+        "when": [
+          "Gray underwater mask 3",
+          "Серая подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_gr/water_mask_gr_3"
+      },
+      {
+        "when": [
+          "Orange underwater mask 1",
+          "Оранжевая подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_o/water_mask_o_1"
+      },
+      {
+        "when": [
+          "Orange underwater mask 2",
+          "Оранжевая подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_o/water_mask_o_2"
+      },
+      {
+        "when": [
+          "Orange underwater mask 3",
+          "Оранжевая подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_o/water_mask_o_3"
+      },
+      {
+        "when": [
+          "Purple underwater mask 1",
+          "Фиолетовая подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_p/water_mask_p_1"
+      },
+      {
+        "when": [
+          "Purple underwater mask 2",
+          "Фиолетовая подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_p/water_mask_p_2"
+      },
+      {
+        "when": [
+          "Purple underwater mask 3",
+          "Фиолетовая подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_p/water_mask_p_3"
+      },
+      {
+        "when": [
+          "Red underwater mask 1",
+          "Красная подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_r/water_mask_r_1"
+      },
+      {
+        "when": [
+          "Red underwater mask 2",
+          "Красная подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_r/water_mask_r_2"
+      },
+      {
+        "when": [
+          "Red underwater mask 3",
+          "Красная подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_r/water_mask_r_3"
+      },
+      {
+        "when": [
+          "White underwater mask 1",
+          "Белая подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_w/water_mask_w_1"
+      },
+      {
+        "when": [
+          "White underwater mask 2",
+          "Белая подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_w/water_mask_w_2"
+      },
+      {
+        "when": [
+          "White underwater mask 3",
+          "Белая подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_w/water_mask_w_3"
+      },
+      {
+        "when": [
+          "Yellow underwater mask 1",
+          "Жёлтая подводная маска 1"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_y/water_mask_y_1"
+      },
+      {
+        "when": [
+          "Yellow underwater mask 2",
+          "Жёлтая подводная маска 2"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_y/water_mask_y_2"
+      },
+      {
+        "when": [
+          "Yellow underwater mask 3",
+          "Жёлтая подводная маска 3"
+        ],
+        "model": "item/carved_pumpkin/water_mask/water_mask_y/water_mask_y_3"
+      },
+      {
+        "when": [
+          "Simple earflap",
+          "Простая ушанка"
+        ],
+        "model": "item/carved_pumpkin/winter/ushanka"
+      },
+      {
+        "when": [
+          "DST headphones",
+          "Наушники из ДСТ"
+        ],
+        "model": "item/carved_pumpkin/winter/naushniki/naushniki_dst"
+      },
+      {
+        "when": [
+          "New Year's cap",
+          "Новогодний колпак"
+        ],
+        "model": "item/carved_pumpkin/winter/novogodii/novogodii_kolpak"
+      },
+      {
+        "when": [
+          "Blue hat",
+          "Синяя шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/b_shapka"
+      },
+      {
+        "when": [
+          "Green hat",
+          "Зелёная шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/g_shapka"
+      },
+      {
+        "when": [
+          "Gray hat",
+          "Серая шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/gr_shapka"
+      },
+      {
+        "when": [
+          "Orange hat",
+          "Оранжевая шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/o_shapka"
+      },
+      {
+        "when": [
+          "Purple hat",
+          "Фиолетовая шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/p_shapka"
+      },
+      {
+        "when": [
+          "Red hat",
+          "Красная шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/r_shapka"
+      },
+      {
+        "when": [
+          "White hat",
+          "Белая шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/w_shapka"
+      },
+      {
+        "when": [
+          "Yellow hat",
+          "Жёлтая шапка"
+        ],
+        "model": "item/carved_pumpkin/winter/shapka/y_shapka"
+      },
+      {
+        "when": [
+          "Red-Green scarf",
+          "Красно-зелёный шарф"
+        ],
+        "model": "item/carved_pumpkin/winter/sharf/sharf_red_and_green"
+      },
+      {
+        "when": [
+          "Red scarf",
+          "Красный шарф"
+        ],
+        "model": "item/carved_pumpkin/winter/sharf/red_sharf"
+      },
+      {
+        "when": [
+          "Question mark",
+          "Вопросительный знак"
+        ],
+        "model": "item/carved_pumpkin/znak/voprositelnii"
+      },
+      {
+        "when": [
+          "Question and exclamation mark",
+          "Вопросительный и восклицательный знак"
+        ],
+        "model": "item/carved_pumpkin/znak/voprositelnii_vosklecatelnii"
+      },
+      {
+        "when": [
+          "Exclamation mark",
+          "Восклицательный знак"
+        ],
+        "model": "item/carved_pumpkin/znak/vosklecatelnii"
+      },
+      {
+        "when": [
+          "Exclamation and question mark",
+          "Восклицательный и вопросительный знак"
+        ],
+        "model": "item/carved_pumpkin/znak/vosklecatelnii_voprositelnii"
+      },
+      {
+        "when": [
+          "Boyarsky's hat 1",
+          "Шляпа Боярского 1"
+        ],
+        "model": "item/carved_pumpkin/reference/baiarslii_hat/baiarslii_hat_1"
+      },
+      {
+        "when": [
+          "Boyarsky's hat 2",
+          "Шляпа Боярского 2"
+        ],
+        "model": "item/carved_pumpkin/reference/baiarslii_hat/baiarslii_hat_2"
+      },
+      {
+        "when": [
+          "Boyarsky's hat 3",
+          "Шляпа Боярского 3"
+        ],
+        "model": "item/carved_pumpkin/reference/baiarslii_hat/baiarslii_hat_3"
+      },
+      {
+        "when": [
+          "Cleaner's Cap 1",
+          "Шапка чистильщика 1"
+        ],
+        "model": "item/carved_pumpkin/reference/cleaners_cap/cleaners_cap_1"
+      },
+      {
+        "when": [
+          "Cleaner's Cap 2",
+          "Шапка чистильщика 2"
+        ],
+        "model": "item/carved_pumpkin/reference/cleaners_cap/cleaners_cap_2"
+      },
+      {
+        "when": [
+          "Cleaner's Cap 3",
+          "Шапка чистильщика 3"
+        ],
+        "model": "item/carved_pumpkin/reference/cleaners_cap/cleaners_cap_3"
+      },
+      {
+        "when": [
+          "Cleaner's Cap 4",
+          "Шапка чистильщика 4"
+        ],
+        "model": "item/carved_pumpkin/reference/cleaners_cap/cleaners_cap_4"
+      },
+      {
+        "when": [
+          "Handyman's Handle",
+          "Рычаг умельца"
+        ],
+        "model": "item/carved_pumpkin/reference/handymans_handle"
+      },
+      {
+        "when": [
+          "Puss in Boots hat",
+          "Шляпа Кота в сапогах"
+        ],
+        "model": "item/carved_pumpkin/reference/puss_in_boots_hat"
+      },
+      {
+        "when": [
+          "Farmer's hat",
+          "Шляпа фермера"
+        ],
+        "model": "item/carved_pumpkin/profesions/farmer_hat"
+      },
+      {
+        "when": [
+          "Sailor's cap",
+          "Фуражка юнги"
+        ],
+        "model": "item/carved_pumpkin/profesions/matros"
+      },
+      {
+        "when": [
+          "Graduate",
+          "Выпускник"
+        ],
+        "model": "item/carved_pumpkin/academy_hat"
+      },
+      {
+        "when": [
+          "Arrow in the body",
+          "Стрела в теле"
+        ],
+        "model": "item/carved_pumpkin/arrow"
+      },
+      {
+        "when": [
+          "Cone",
+          "Конус"
+        ],
+        "model": "item/carved_pumpkin/konus"
+      },
+      {
+        "when": [
+          "Rubik's Cube",
+          "Кубик Рубика"
+        ],
+        "model": "item/carved_pumpkin/kubik_rubika"
+      },
+      {
+        "when": [
+          "Monarch's crown",
+          "Корона монарха"
+        ],
+        "model_complex": {
+          "type": "select",
+          "property": "display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "model",
+                "model": "item/carved_pumpkin/monarh_crown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "model",
+            "model": "item/carved_pumpkin/monarh_crown_hat"
+          }
+        }
+      },
+      {
+        "when": [
+          "Panisher",
+          "Пригоратель"
+        ],
+        "model": "item/carved_pumpkin/pan"
+      }
+    ]
+  },
+  "cherry_door": {
+    "base": "item/cherry_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/cherry_vibitaia_door"
+      }
+    ]
+  },
+  "chicken": {
+    "base": "item/chicken",
+    "variants": [
+      {
+        "when": [
+          "Chicken leg",
+          "Куриная ножка"
+        ],
+        "model": "item/chicken/chicken_leg"
+      }
+    ]
+  },
+  "cobweb": {
+    "base": "item/cobweb",
+    "variants": [
+      {
+        "when": [
+          "Sticky web",
+          "Липкая паутина"
+        ],
+        "model": "item/cobweb/sticky_web"
+      }
+    ]
+  },
+  "cooked_chicken": {
+    "base": "item/cooked_chicken",
+    "variants": [
+      {
+        "when": [
+          "Chicken leg",
+          "Куриная ножка"
+        ],
+        "model": "item/cooked_chicken/cooked_chicken_leg"
+      }
+    ]
+  },
+  "crimson_door": {
+    "base": "item/crimson_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/crimson_vibitaia_door"
+      }
+    ]
+  },
+  "crossbow": {
+    "base": "item/crossbow",
+    "variants": [
+      {
+        "when": [
+          "Speaker",
+          "Громкоговоритель"
+        ],
+        "model": "item/crossbow/speaker"
+      },
+      {
+        "when": [
+          "Golden microphone",
+          "Золотой микрофон"
+        ],
+        "model": "item/crossbow/microfon/gold_microfon"
+      },
+      {
+        "when": [
+          "Golden party microphone",
+          "Золотой пати микрофон"
+        ],
+        "model": "item/crossbow/microfon/gold_microfon_paty"
+      },
+      {
+        "when": [
+          "Golden party microphone on a stand",
+          "Золотой пати микрофон на стойке"
+        ],
+        "model": "item/crossbow/microfon/gold_microfon_paty_stand"
+      },
+      {
+        "when": [
+          "Golden microphone on a stand",
+          "Золотой микрофон на стойке"
+        ],
+        "model": "item/crossbow/microfon/gold_microfon_stand"
+      },
+      {
+        "when": [
+          "Microphone",
+          "Микрофон"
+        ],
+        "model": "item/crossbow/microfon/microfon"
+      },
+      {
+        "when": [
+          "Party microphone",
+          "Пати микрофон"
+        ],
+        "model": "item/crossbow/microfon/microfon_paty"
+      },
+      {
+        "when": [
+          "Party microphone on a stand",
+          "Пати микрофон на стойке"
+        ],
+        "model": "item/crossbow/microfon/microfon_paty_stand"
+      },
+      {
+        "when": [
+          "Microphone on a stand",
+          "Микрофон на стойке"
+        ],
+        "model": "item/crossbow/microfon/microfon_stand"
+      }
+    ]
+  },
+  "dark_oak_door": {
+    "base": "item/dark_oak_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/dark_oak_vibitaia_door"
+      }
+    ]
+  },
+  "dried_kelp": {
+    "base": "item/dried_kelp",
+    "variants": [
+      {
+        "when": [
+          "Chips",
+          "Чипсина"
+        ],
+        "model": "item/dried_kelp/cheeps"
+      },
+      {
+        "when": [
+          "Popcorn",
+          "Попкорн"
+        ],
+        "model": "item/dried_kelp/popcorn"
+      },
+      {
+        "when": [
+          "Bucket of popcorn",
+          "Ведро попкорна"
+        ],
+        "model": "item/dried_kelp/popcorns"
+      }
+    ]
+  },
+  "flower_pot": {
+    "base": "item/flower_pot",
+    "variants": [
+      {
+        "when": [
+          "Basket for flowers",
+          "Корзина для цветов"
+        ],
+        "model": "item/flower_pot/flowersing"
+      },
+      {
+        "when": [
+          "Basket blue flowers",
+          "Корзина синих цветов"
+        ],
+        "model": "item/flower_pot/flowersing_blu"
+      },
+      {
+        "when": [
+          "Basket of Crimson Mushrooms",
+          "Корзина багровых грибов"
+        ],
+        "model": "item/flower_pot/flowersing_crimson"
+      },
+      {
+        "when": [
+          "Basket light blue flowers",
+          "Корзина голубых цветов"
+        ],
+        "model": "item/flower_pot/flowersing_lightblu"
+      },
+      {
+        "when": [
+          "Basket Nether Wart",
+          "Корзина Нароста Нижнего мира"
+        ],
+        "model": "item/flower_pot/flowersing_nether_wart"
+      },
+      {
+        "when": [
+          "Basket red flowers",
+          "Корзина красных цветов"
+        ],
+        "model": "item/flower_pot/flowersing_red"
+      },
+      {
+        "when": [
+          "Basket of Warped Mushrooms",
+          "Корзина искажённых грибов"
+        ],
+        "model": "item/flower_pot/flowersing_warped"
+      },
+      {
+        "when": [
+          "Basket white flowers",
+          "Корзина белых цветов"
+        ],
+        "model": "item/flower_pot/flowersing_white"
+      }
+    ]
+  },
+  "glass": {
+    "base": "block/glass",
+    "variants": [
+      {
+        "when": [
+          "Garland",
+          "Гирлянда"
+        ],
+        "model": "item/glass/light_gerlyanda"
+      },
+      {
+        "when": [
+          "Checkboxes",
+          "Флажки"
+        ],
+        "model": "item/glass/ne_gerlyanda"
+      },
+      {
+        "when": [
+          "Colored garlands",
+          "Цветная гирлянда"
+        ],
+        "model": "item/glass/rgbo_gerlyanda"
+      },
+      {
+        "when": [
+          "Stars",
+          "Звёздочки"
+        ],
+        "model": "item/glass/star_gerlyanda"
+      },
+      {
+        "when": [
+          "Snow globe",
+          "Снежный шар"
+        ],
+        "model": "item/glass/ngshar"
+      }
+    ]
+  },
+  "glass_bottle": {
+    "base": "item/glass_bottle",
+    "variants": [
+      {
+        "when": [
+          "Empty jar",
+          "Пустая банка"
+        ],
+        "model": "item/glass_bottle/banka_0"
+      },
+      {
+        "when": [
+          "Honey jar",
+          "Банка мёда"
+        ],
+        "model": "item/glass_bottle/banka_meda"
+      },
+      {
+        "when": [
+          "Jam jar",
+          "Банка варенья"
+        ],
+        "model": "item/glass_bottle/banka_varenya"
+      },
+      {
+        "when": [
+          "Glass",
+          "Бокал"
+        ],
+        "model": "item/glass_bottle/bockal"
+      },
+      {
+        "when": [
+          "Bonk",
+          "Бонк"
+        ],
+        "model": "item/glass_bottle/bonk0"
+      },
+      {
+        "when": [
+          "Mug",
+          "Кружка"
+        ],
+        "model": "item/glass_bottle/cup0"
+      },
+      {
+        "when": [
+          "Cup",
+          "Стакан"
+        ],
+        "model": "item/glass_bottle/stackan"
+      }
+    ]
+  },
+  "gold_nugget": {
+    "base": "item/gold_nugget",
+    "variants": [
+      {
+        "when": [
+          "Ring",
+          "Кольцо"
+        ],
+        "model": "item/gold_nugget/ring"
+      },
+      {
+        "when": [
+          "Wedding ring",
+          "Обручальное кольцо"
+        ],
+        "model": "item/gold_nugget/wedding_ring"
+      },
+      {
+        "when": [
+          "Coin",
+          "Монетка"
+        ],
+        "model": "item/gold_nugget/coin"
+      },
+      {
+        "when": [
+          "Gold coins",
+          "Золотые монеты"
+        ],
+        "model": "item/gold_nugget/coins"
+      }
+    ]
+  },
+  "golden_carrot": {
+    "base": "item/golden_carrot",
+    "variants": [
+      {
+        "when": [
+          "Golden berries",
+          "Золотые ягоды"
+        ],
+        "model": "item/golden_carrot/golden_berry"
+      }
+    ]
+  },
+  "golden_sword": {
+    "base": "item/golden_sword",
+    "variants": [
+      {
+        "when": [
+          "Great golden sword",
+          "Большой золотой меч"
+        ],
+        "model": "item/golden_sword/golden_sword_big"
+      }
+    ]
+  },
+  "iron_axe": {
+    "base": "item/iron_axe",
+    "variants": [
+      {
+        "when": "Iron spear",
+        "model": "item/iron_axe/spear"
+      },
+      {
+        "when": "Железное копьё",
+        "model": "item/iron_axe/spear"
+      }
+    ]
+  },
+  "iron_ingot": {
+    "base": "item/iron_ingot",
+    "variants": [
+      {
+        "when": [
+          "Black handcuffs",
+          "Чёрные наручники"
+        ],
+        "model": "item/iron_ingot/handcuffs/black_handcuffs"
+      },
+      {
+        "when": [
+          "Iron handcuffs",
+          "Железные наручники"
+        ],
+        "model": "item/iron_ingot/handcuffs/iron_handcuffs"
+      },
+      {
+        "when": [
+          "Pink handcuffs",
+          "Розовые наручники"
+        ],
+        "model": "item/iron_ingot/handcuffs/purple_handcuffs"
+      },
+      {
+        "when": [
+          "Chemical test tubes",
+          "Химические пробирки"
+        ],
+        "model": "item/iron_ingot/labs/probirks"
+      },
+      {
+        "when": "Медная сакура",
+        "model": "item/iron_ingot/figurines/sakura_copper"
+      },
+      {
+        "when": "Фигурка Гвардии",
+        "model": "item/iron_ingot/figurines/gvardia"
+      },
+      {
+        "when": [
+          "Remote control from the nuke",
+          "Пульт от ядерки"
+        ],
+        "model": "item/iron_ingot/button/pult_ot_yaderki"
+      },
+      {
+        "when": [
+          "Dangerous red button",
+          "Опасная красная кнопка"
+        ],
+        "model": "item/iron_ingot/button/red_button"
+      },
+      {
+        "when": [
+          "Homeless installation",
+          "Бомж установка"
+        ],
+        "model": "item/iron_ingot/barabans/bomj_ustanovka"
+      },
+      {
+        "when": [
+          "Electronic drum kit",
+          "Электронная барабанная установка"
+        ],
+        "model": "item/iron_ingot/barabans/barabans"
+      },
+      {
+        "when": [
+          "Construction fencing",
+          "Строительное ограждение"
+        ],
+        "model": "item/iron_ingot/build/stoitelnoe_ograjdenie"
+      },
+      {
+        "when": [
+          "eForium",
+          "ЭйФориум"
+        ],
+        "model": "item/iron_ingot/eforium"
+      },
+      {
+        "when": [
+          "Blue christmas tree toy",
+          "Синяя ёлочная игрушка"
+        ],
+        "model": "item/iron_ingot/christmas_toy/blu"
+      },
+      {
+        "when": [
+          "Green christmas tree toy",
+          "Зелёная ёлочная игрушка"
+        ],
+        "model": "item/iron_ingot/christmas_toy/green"
+      },
+      {
+        "when": [
+          "Red christmas tree toy",
+          "Красная ёлочная игрушка"
+        ],
+        "model": "item/iron_ingot/christmas_toy/red"
+      },
+      {
+        "when": [
+          "Yellow christmas tree toy",
+          "Жёлтая ёлочная игрушка"
+        ],
+        "model": "item/iron_ingot/christmas_toy/yellow"
+      }
+    ]
+  },
+  "iron_pickaxe": {
+    "base": "item/iron_pickaxe",
+    "variants": [
+      {
+        "when": [
+          "Wire cutters",
+          "Кусачки для проволоки"
+        ],
+        "model": "item/iron_pickaxe/kuschki"
+      }
+    ]
+  },
+  "jungle_door": {
+    "base": "item/jungle_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/jungle_vibitaia_door"
+      }
+    ]
+  },
+  "lantern": {
+    "base": "item/lantern",
+    "variants": [
+      {
+        "when": [
+          "Kerosene lamp",
+          "Керосиновая лампа"
+        ],
+        "model": "item/lantern/cerosin_lamp"
+      },
+      {
+        "when": [
+          "Kerosene lamp off",
+          "Керосиновая лампа выключена"
+        ],
+        "model": "item/lantern/cerosin_lamp_0"
+      },
+      {
+        "when": [
+          "Kerosene lamp soul",
+          "Керосиновая лампа душ"
+        ],
+        "model": "item/lantern/cerosin_lamp_soul"
+      },
+      {
+        "when": [
+          "Table lamp",
+          "Настольная лампа"
+        ],
+        "model": "item/lantern/nastol_lamp"
+      },
+      {
+        "when": [
+          "Table lamp raised",
+          "Настольная лампа поднята"
+        ],
+        "model": "item/lantern/nastol_lamp_up"
+      },
+      {
+        "when": [
+          "Green lamp",
+          "Зелёная лампа"
+        ],
+        "model": "item/lantern/svetilnik"
+      },
+      {
+        "when": [
+          "Japanese lantern",
+          "Японский фонарь"
+        ],
+        "model": "item/lantern/svetilnik_japan"
+      }
+    ]
+  },
+  "lectern": {
+    "base": "block/lectern",
+    "variants": [
+      {
+        "when": [
+          "Stone lectern",
+          "Каменная кафедра"
+        ],
+        "model": "item/lectern/stone_lectern"
+      }
+    ]
+  },
+  "mangrove_door": {
+    "base": "item/mangrove_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/mangrove_vibitaia_door"
+      }
+    ]
+  },
+  "mushroom_stew": {
+    "base": "item/mushroom_stew",
+    "variants": [
+      {
+        "when": [
+          "Multi salad",
+          "Мульти салат"
+        ],
+        "model": "item/mushroom_stew/salat1_bowl"
+      },
+      {
+        "when": [
+          "Light salad",
+          "Лёгкий салат"
+        ],
+        "model": "item/mushroom_stew/salat2_bowl"
+      },
+      {
+        "when": [
+          "Salmon in a bowl",
+          "Лосось в миске"
+        ],
+        "model": "item/mushroom_stew/losos_bowl"
+      }
+    ]
+  },
+  "netherite_axe": {
+    "base": "item/netherite_axe",
+    "variants": [
+      {
+        "when": "Kratos' axe",
+        "model": "item/netherite_axe/kratos_axe"
+      },
+      {
+        "when": "Топор Кратоса",
+        "model": "item/netherite_axe/kratos_axe"
+      },
+      {
+        "when": "Коса Сона",
+        "model": "item/netherite_axe/kosa_son"
+      },
+      {
+        "when": "Lobo sickle",
+        "model": "item/netherite_axe/serp_lobo"
+      },
+      {
+        "when": "Cерп Лобо",
+        "model": "item/netherite_axe/serp_lobo"
+      }
+    ]
+  },
+  "netherite_sword": {
+    "base": "item/netherite_sword",
+    "variants": [
+      {
+        "when": [
+          "Bamboo Bo",
+          "Бамбуковая Бо"
+        ],
+        "model": "item/netherite_sword/bamboo_trost"
+      },
+      {
+        "when": [
+          "Crucible",
+          "Горнило Палача"
+        ],
+        "model": "item/netherite_sword/doom_sword"
+      },
+      {
+        "when": [
+          "Great golden sword",
+          "Большой золотой меч"
+        ],
+        "model": "item/netherite_sword/golden_sword_big"
+      },
+      {
+        "when": [
+          "Metal katana",
+          "Металлическая катана"
+        ],
+        "model_complex": {
+          "type": "select",
+          "property": "display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "model",
+                "model": "item/netherite_sword/katana_hand"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "model",
+            "model": "item/netherite_sword/katana"
+          }
+        }
+      },
+      {
+        "when": [
+          "Katana Murasama",
+          "Катана Мурасама"
+        ],
+        "model_complex": {
+          "type": "select",
+          "property": "display_context",
+          "cases": [
+            {
+              "when": [
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "model",
+                "model": "item/netherite_sword/katana_murasama_hand"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "model",
+            "model": "item/netherite_sword/katana_murasama"
+          }
+        }
+      },
+      {
+        "when": [
+          "Puss in Boots Sword",
+          "Шпага кота в сапогах"
+        ],
+        "model": "item/netherite_sword/shpaga_pib"
+      },
+      {
+        "when": [
+          "Lobo Sickle",
+          "Серп Лобо"
+        ],
+        "model": "item/netherite_sword/serp_lobo"
+      },
+      {
+        "when": [
+          "3D Blue lightsaber",
+          "3D Синий световой меч"
+        ],
+        "model": "item/netherite_sword/star_wars/blue_lightsaber"
+      },
+      {
+        "when": [
+          "3D Green lightsaber",
+          "3D Зелёный световой меч"
+        ],
+        "model": "item/netherite_sword/star_wars/green_lightsaber"
+      },
+      {
+        "when": [
+          "3D Red lightsaber",
+          "3D Красный световой меч"
+        ],
+        "model": "item/netherite_sword/star_wars/red_lightsaber"
+      }
+    ]
+  },
+  "note_block": {
+    "base": "block/note_block",
+    "variants": [
+      {
+        "when": [
+          "Directional jukebox",
+          "Направленный проигрыватель"
+        ],
+        "model": "item/note_block/jukebox"
+      },
+      {
+        "when": [
+          "Mine jukebox",
+          "Мини проигрыватель"
+        ],
+        "model": "item/note_block/mini_jukebox"
+      },
+      {
+        "when": [
+          "Radio jukebox",
+          "Радио проигрыватель"
+        ],
+        "model": "item/note_block/radioi_jukebox"
+      }
+    ]
+  },
+  "oak_door": {
+    "base": "item/oak_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/oak_vibitaia_door"
+      }
+    ]
+  },
+  "oak_log": {
+    "base": "block/oak_log",
+    "variants": [
+      {
+        "when": [
+          "Logs",
+          "Брёвна"
+        ],
+        "model": "item/oak_log/brevna"
+      },
+      {
+        "when": [
+          "Log",
+          "Бревно"
+        ],
+        "model": "item/oak_log/brevno"
+      },
+      {
+        "when": [
+          "Half a log",
+          "Половина бревна"
+        ],
+        "model": "item/oak_log/pol_brevna"
+      },
+      {
+        "when": [
+          "Cut log",
+          "Обрезанное бревно"
+        ],
+        "model": "item/oak_log/pol_pol_brevna"
+      },
+      {
+        "when": [
+          "Stack of logs",
+          "Стопка брёвен"
+        ],
+        "model": "item/oak_log/stopka_breven"
+      }
+    ]
+  },
+  "painting": {
+    "base": "item/painting",
+    "variants": [
+      {
+        "when": [
+          "Paintbrush",
+          "Кисточка"
+        ],
+        "model": "item/painting/paintbrush"
+      },
+      {
+        "when": "1.20",
+        "model": "item/painting/1.20"
+      },
+      {
+        "when": [
+          "Cats",
+          "Котики"
+        ],
+        "model": "item/painting/animals"
+      },
+      {
+        "when": "Euphorium 3",
+        "model": "item/painting/ep_3"
+      },
+      {
+        "when": [
+          "Fox",
+          "Лисичка"
+        ],
+        "model": "item/painting/fox"
+      },
+      {
+        "when": "ilyyshka",
+        "model": "item/painting/ilyyshka"
+      },
+      {
+        "when": [
+          "Sunflower",
+          "Подсолнух"
+        ],
+        "model": "item/painting/sunflower"
+      },
+      {
+        "when": [
+          "Wandering Trader",
+          "Странствующий торговец"
+        ],
+        "model": "item/painting/trader"
+      },
+      {
+        "when": [
+          "Webber",
+          "Веббер"
+        ],
+        "model": "item/painting/webber"
+      }
+    ]
+  },
+  "paper": {
+    "base": "item/paper",
+    "variants": [
+      {
+        "when": [
+          "Webber axolotl",
+          "Веббер аксолотль"
+        ],
+        "model": "item/paper/life_size_figures/webber_2_axolotl"
+      },
+      {
+        "when": [
+          "Webber izralityan",
+          "Веббер izralityan"
+        ],
+        "model": "item/paper/life_size_figures/webber_2_izralityan"
+      },
+      {
+        "when": [
+          "Webber summer",
+          "Веббер летний"
+        ],
+        "model": "item/paper/life_size_figures/webber_2_summer"
+      },
+      {
+        "when": [
+          "RudJish",
+          "Руди"
+        ],
+        "model": "item/paper/life_size_figures/rudjish"
+      },
+      {
+        "when": [
+          "RudJish horny",
+          "Руди хорни"
+        ],
+        "model": "item/paper/life_size_figures/rudjish_horny"
+      },
+      {
+        "when": [
+          "Tea bag",
+          "Чайный пакетик"
+        ],
+        "model": "item/paper/tea_pocket"
+      },
+      {
+        "when": [
+          "Stack of money",
+          "Стопка денег"
+        ],
+        "model": "item/paper/money_1"
+      },
+      {
+        "when": [
+          "Medium stack of money",
+          "Средняя стопка денег"
+        ],
+        "model": "item/paper/money_2"
+      },
+      {
+        "when": [
+          "Big stack of money",
+          "Большая стопка денег"
+        ],
+        "model": "item/paper/money_4"
+      }
+    ]
+  },
+  "red_dye": {
+    "base": "item/red_dye",
+    "variants": [
+      {
+        "when": [
+          "Color Palette",
+          "Палитра цветов",
+          "Палитра ряби"
+        ],
+        "model": "item/red_dye/color_palette"
+      }
+    ]
+  },
+  "salmon": {
+    "base": "item/salmon",
+    "variants": [
+      {
+        "when": [
+          "Nigiri",
+          "Нигири"
+        ],
+        "model": "item/salmon/nigiri"
+      },
+      {
+        "when": [
+          "Onigiri",
+          "Онигири"
+        ],
+        "model": "item/salmon/onigiri"
+      },
+      {
+        "when": [
+          "Rolls",
+          "Роллы"
+        ],
+        "model": "item/salmon/rolls"
+      }
+    ]
+  },
+  "spruce_door": {
+    "base": "item/spruce_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/spruce_vibitaia_door"
+      }
+    ]
+  },
+  "spyglass": {
+    "base": "item/spyglass",
+    "variants": [
+      {
+        "when": [
+          "Invisible spyglass",
+          "Невидимая подзорная труба"
+        ],
+        "model": "item/spyglass/0spyglass"
+      }
+    ]
+  },
+  "stick": {
+    "base": "item/stick",
+    "variants": [
+      {
+        "when": [
+          "Black cane",
+          "Чёрная трость"
+        ],
+        "model": "item/stick/trost"
+      },
+      {
+        "when": "⠕Трость со шляпой⢘",
+        "model": "item/stick/trost_hat"
+      },
+      {
+        "when": [
+          "Lollipop cane",
+          "Трость леденец"
+        ],
+        "model": "item/stick/trost_ledenec"
+      },
+      {
+        "when": "dickaya ambrlla",
+        "model_complex": {
+          "type": "condition",
+          "property": "component",
+          "predicate": "enchantments",
+          "value": [
+            {
+              "enchantments": [
+                "knockback"
+              ],
+              "levels": 3
+            }
+          ],
+          "on_true": {
+            "type": "composite",
+            "models": [
+              {
+                "type": "select",
+                "property": "display_context",
+                "cases": [
+                  {
+                    "when": [
+                      "thirdperson_righthand"
+                    ],
+                    "model": {
+                      "type": "model",
+                      "model": "item/stick/rolled_up_dickaya_ambrlla"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "model",
+                  "model": "item/stick/dickaya_ambrlla"
+                }
+              }
+            ]
+          },
+          "on_false": {
+            "type": "model",
+            "model": "item/stick/rolled_up_dickaya_ambrlla"
+          }
+        }
+      }
+    ]
+  },
+  "stone_sword": {
+    "base": "item/stone_sword",
+    "variants": [
+      {
+        "when": [
+          "Pan",
+          "Крест"
+        ],
+        "model": "item/stone_sword/pan"
+      }
+    ]
+  },
+  "torch": {
+    "base": "item/torch",
+    "variants": [
+      {
+        "when": [
+          "Wall Mounted Torch Holder",
+          "Настенный держатель факела"
+        ],
+        "model": "item/torch/svetilnik_stenna"
+      },
+      {
+        "when": [
+          "Torch stand",
+          "Подставка для факела"
+        ],
+        "model": "item/torch/torching"
+      }
+    ]
+  },
+  "totem_of_undying": {
+    "base": "item/totem_of_undying",
+    "variants": [
+      {
+        "when": [
+          "Webber",
+          "Веббер"
+        ],
+        "model": "item/totem_of_undying/webber/webber"
+      },
+      {
+        "when": [
+          "Webber Black hat",
+          "Веббер Блек хет"
+        ],
+        "model": "item/totem_of_undying/webber/webber_black_hat"
+      },
+      {
+        "when": [
+          "Webber Blin",
+          "Веббер Блин"
+        ],
+        "model": "item/totem_of_undying/webber/webber_blin"
+      },
+      {
+        "when": [
+          "Webber christmas",
+          "Веббер новый год"
+        ],
+        "model": "item/totem_of_undying/webber/webber_christmas"
+      },
+      {
+        "when": [
+          "Webber mafiozi",
+          "Веббер мафиози"
+        ],
+        "model": "item/totem_of_undying/webber/webber_mafiozi"
+      },
+      {
+        "when": [
+          "Webber stroitel",
+          "Веббер строитель"
+        ],
+        "model": "item/totem_of_undying/webber/webber_stroitel"
+      },
+      {
+        "when": [
+          "Webber th"
+        ],
+        "model": "item/totem_of_undying/webber/webber_th"
+      },
+      {
+        "when": [
+          "Son christmas",
+          "Сон новый год"
+        ],
+        "model": "item/totem_of_undying/son/son_christmas"
+      },
+      {
+        "when": [
+          "Son classic",
+          "Сон классический"
+        ],
+        "model": "item/totem_of_undying/son/son_n_n_classic"
+      },
+      {
+        "when": [
+          "Son hood",
+          "Сон в капюшоне"
+        ],
+        "model": "item/totem_of_undying/son/son_n_n_hood"
+      },
+      {
+        "when": [
+          "Son mafiozi",
+          "Сон мафиози"
+        ],
+        "model": "item/totem_of_undying/son/son_n_n_mafiozi"
+      },
+      {
+        "when": [
+          "Son stroitel",
+          "Сон строитель"
+        ],
+        "model": "item/totem_of_undying/son/son_n_n_stroitel"
+      }
+    ]
+  },
+  "warped_door": {
+    "base": "item/warped_door",
+    "variants": [
+      {
+        "when": [
+          "Broken door",
+          "Выбитая дверь"
+        ],
+        "model": "item/doors/warped_vibitaia_door"
+      }
+    ]
+  },
+  "white_carpet": {
+    "base": "block/white_carpet",
+    "variants": [
+      {
+        "when": [
+          "Red green carpet",
+          "Красно зелёный ковёр"
+        ],
+        "model": "item/white_carpet/red_green_cover"
+      }
+    ]
+  },
+  "wooden_axe": {
+    "base": "item/wooden_axe",
+    "variants": [
+      {
+        "when": [
+          "Black guitar",
+          "Чёрная гитара"
+        ],
+        "model": "item/wooden_axe/dark_gitar"
+      },
+      {
+        "when": [
+          "Electric guitar",
+          "Электрогитара"
+        ],
+        "model": "item/wooden_axe/electrogitar"
+      },
+      {
+        "when": [
+          "Regular guitar",
+          "Обычная гитара"
+        ],
+        "model": "item/wooden_axe/gitar"
+      },
+      {
+        "when": [
+          "Letov's guitar",
+          "Гитара Летова"
+        ],
+        "model": "item/wooden_axe/gitar_letov"
+      },
+      {
+        "when": [
+          "Rudjish's guitar",
+          "Гитара Руди"
+        ],
+        "model": "item/wooden_axe/gitar_rudi"
+      },
+      {
+        "when": [
+          "Lute",
+          "Лютня"
+        ],
+        "model": "item/wooden_axe/lutnia"
+      }
+    ]
+  },
+  "wooden_pickaxe": {
+    "base": "item/wooden_pickaxe",
+    "variants": [
+      {
+        "when": [
+          "Chisel cutter",
+          "Стамеска резчика"
+        ],
+        "model": "item/wooden_pickaxe/stameska_rezchika"
+      }
+    ]
+  },
+  "writable_book": {
+    "base": "item/writable_book",
+    "variants": [
+      {
+        "when": [
+          "Book of Enchantments",
+          "Книга зачарований"
+        ],
+        "model": "item/written_book/enchanted_book"
+      }
+    ]
+  },
+  "written_book": {
+    "base": "item/written_book",
+    "variants": [
+      {
+        "when": [
+          "Book of Enchantments",
+          "Книга зачарований"
+        ],
+        "model": "item/written_book/enchanted_book"
+      }
+    ]
+  }
+}

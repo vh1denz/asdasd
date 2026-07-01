@@ -1,0 +1,7 @@
+{
+	"parent": "item/decorated_pot/tolsti/tolsti_base",
+	"textures": {
+		"2": "item/decorated_pot/tolsti/blue",
+		"particle": "item/decorated_pot/tolsti/blue"
+	}
+}

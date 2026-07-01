@@ -1,0 +1,7 @@
+{
+	"parent": "item/carved_pumpkin/winter/shapka/shapka_base",
+	"textures": {
+		"particle": "item/carved_pumpkin/winter/shapka/w_shapka",
+		"0": "item/carved_pumpkin/winter/shapka/w_shapka"
+	}
+}
